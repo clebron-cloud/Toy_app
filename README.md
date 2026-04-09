@@ -22,6 +22,10 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+
+This is the first application for the Toy_app
+by [Christian L]. Hello, world!
+
 # Toy_app
 # Toy_app
 # Toy_app
